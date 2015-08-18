@@ -4,4 +4,4 @@ This wiki will host documentation and tips on atomic scale simulations related t
 
 ## Molecular dynamics simulations
 
-- [LAMMPS]
+- [[LAMMPS]]
