@@ -1,0 +1,1 @@
+[LAMMPS](http://lammps.sandia.gov) is a major and versatile molecular dynamics simulation code developed at [Sandia National Laboratory](http://www.sandia.gov). Tutorials for getting started with LAMMPS can be found [here](http://lammps.sandia.gov/tutorials.html).
